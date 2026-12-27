@@ -23,7 +23,8 @@ KERNEL = "mathewdarrenkusuma/vidio-sahabat-ai-daily"
 KAGGLE = ["uvx", "--with", "six", "kaggle@2.2.5"]  # six is missing from its own requirements
 TEXTS = {stories: "sahabat_stories.csv", summaries: "sahabat_summaries.csv"}
 MAX_GPU_SECONDS = 2700
-MAX_WAIT_SECONDS = 5400  # includes time in Kaggle's queue
+MAX_WAIT_SECONDS = 5 * 3600  # mostly for Kaggle's queue, which can take hours; the work itself takes minutes
+MAX_FAILED_CHECKS = 20  # in a row, so about 10 minutes without an answer from Kaggle
 
 
 def kaggle(*args: str) -> str:
@@ -53,15 +54,29 @@ def prepare(folder: Path, limit: int) -> None:
 
 
 def wait() -> None:
-    deadline = time.time() + MAX_WAIT_SECONDS
-    while time.time() < deadline:
+    """Wait until the run is done. One failed status check isn't a failed run."""
+    start = time.time()
+    failed, seen = 0, None
+    while time.time() - start < MAX_WAIT_SECONDS:
         time.sleep(30)
-        status = kaggle("kernels", "status", KERNEL).upper()
-        if "COMPLETE" in status:
+        try:
+            status = kaggle("kernels", "status", KERNEL).upper()
+        except RuntimeError as error:
+            failed += 1
+            if failed >= MAX_FAILED_CHECKS:
+                raise
+            print(f"Kaggle didn't answer, trying again: {str(error).strip().splitlines()[-1]}", flush=True)
+            continue
+        failed = 0
+        state = next((s for s in ("QUEUED", "RUNNING", "COMPLETE", "ERROR", "CANCEL") if s in status), "UNKNOWN")
+        if state != seen:
+            print(f"Kaggle after {(time.time() - start) / 60:.0f} min: {state.lower()}", flush=True)
+            seen = state
+        if state == "COMPLETE":
             return
-        if "ERROR" in status or "CANCEL" in status:
+        if state in ("ERROR", "CANCEL"):
             raise RuntimeError(f"the Kaggle run failed: https://www.kaggle.com/code/{KERNEL}")
-    raise TimeoutError("Kaggle did not finish in time")
+    raise TimeoutError(f"Kaggle did not finish in {MAX_WAIT_SECONDS / 3600:.0f} hours, last seen: {seen}")
 
 
 def main() -> None:
