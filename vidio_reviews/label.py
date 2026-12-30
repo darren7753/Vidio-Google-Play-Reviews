@@ -12,6 +12,7 @@ with a confidence.
 
 import argparse
 import hashlib
+import http.client
 import json
 import math
 import os
@@ -29,6 +30,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 CACHE = Path(os.environ.get("VIDIO_CACHE", Path.home() / ".cache" / "vidio-reviews"))
+DOWNLOAD_TRIES = 4  # the model is 5.8 GB, and one bad download failed the night of 2026-12-29
 
 MODEL = (
     "https://huggingface.co/gmonsoon/gemma2-9b-cpt-sahabatai-v1-instruct-GGUF/resolve/"
@@ -213,22 +215,34 @@ def pick(question: str, top_logprobs: list[dict], exclude: tuple[str, ...] = ())
 
 
 def download(url: str, sha256: str) -> Path:
+    """Download a file once and check it. A dropped connection can look like a normal end, so a bad file is tried again."""
     path = CACHE / url.rsplit("/", 1)[-1]
     if path.exists():
         return path
     CACHE.mkdir(parents=True, exist_ok=True)
     temp = path.with_name(path.name + ".part")
-    digest = hashlib.sha256()
-    print("downloading", path.name, flush=True)
-    with urllib.request.urlopen(url, timeout=60) as src, open(temp, "wb") as dst:
-        while chunk := src.read(1 << 20):
-            digest.update(chunk)
-            dst.write(chunk)
-    if digest.hexdigest() != sha256:
-        temp.unlink()
-        raise RuntimeError(f"{path.name} is corrupted or has changed")
-    temp.replace(path)
-    return path
+    for attempt in range(1, DOWNLOAD_TRIES + 1):
+        print("downloading", path.name, flush=True)
+        digest, size, expected = hashlib.sha256(), 0, None
+        try:
+            with urllib.request.urlopen(url, timeout=60) as src, open(temp, "wb") as dst:
+                expected = src.headers.get("Content-Length")
+                while chunk := src.read(1 << 20):
+                    digest.update(chunk)
+                    dst.write(chunk)
+                    size += len(chunk)
+            if digest.hexdigest() == sha256:
+                temp.replace(path)
+                return path
+            problem = f"got {size:,} of {int(expected):,} bytes" if expected else f"got {size:,} bytes"
+            problem += ", and the checksum is wrong"
+        except (OSError, http.client.HTTPException) as error:
+            problem = f"{type(error).__name__}: {error}"
+        temp.unlink(missing_ok=True)
+        print(f"try {attempt} of {DOWNLOAD_TRIES} failed: {problem}", flush=True)
+        if attempt < DOWNLOAD_TRIES:
+            time.sleep(15 * attempt)
+    raise RuntimeError(f"{path.name} could not be downloaded, or it has changed ({problem})")
 
 
 def default_build() -> str:
