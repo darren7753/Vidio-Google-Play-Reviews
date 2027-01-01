@@ -41,90 +41,89 @@ I built the first version in 2023 with GPT-3.5 and MongoDB. It worked until GitH
 
 <!-- summary -->
 <details>
-<summary><b>Daily: 30 Dec 2026</b>, compared with 29 Dec 2026</summary>
+<summary><b>Daily: 31 Dec 2026</b>, compared with 30 Dec 2026</summary>
 
-- **Is it better or worse?** No clear change: **66.67%** of reviews were negative on Wed, 30 Dec 2026, up **10.42 pp** from **56.25%** on 29 Dec 2026. With 15 reviews, that is within the normal ups and downs.
-- **Is it a trend?** No clear trend: **69.14%** of reviews were negative over the last four days, and **64.77%** in the four before. That could be chance.
-- **What is behind it?** The biggest complaint was **Login & OTP**, in **13.33%** of reviews. No single complaint clearly grew or shrank.
+- **Is it better or worse?** No clear change: **84.62%** of reviews were negative on Thu, 31 Dec 2026, up **17.95 pp** from **66.67%** on 30 Dec 2026. With 13 reviews, that is within the normal ups and downs.
+- **Is it a trend?** No clear trend: **64.71%** of reviews were negative over the last four days, and **70.21%** in the four before. That could be chance.
+- **What is behind it?** The biggest complaint was **Ads**, in **30.77%** of reviews. No single complaint clearly grew or shrank.
 - **What are people saying?** Biggest complaint first, as a share of all reviews:
-  - **Login & OTP** (13.33%, up 13.33 pp): not being able to log in or sign up.<br/><em>“untuk smntra bintang 2 akun saya udah berlangganan tiba" akun yg udah berlangganan ngk bisa masuk, mohon caranya gmn untuk masuk”</em>
-  - **Payment & access** (13.33%, down 11.67 pp): paid but can't watch, or the package isn't active.<br/><em>“sudah bayar paket tapi gabisa dipake, aneh”</em>
-  - **Buffering & playback** (13.33%, up 7.08 pp): buffering, freezing or lag.<br/><em>“jaringan lancar2 aja, cmn di apk ini aja yang lemot”</em>
-  - **Ads** (6.67%, up 0.42 pp): ads even though they pay for a subscription.
-  - **Crashes & app errors** (6.67%, up 6.67 pp): errors and bugs.<br/><em>“aplikasi apa ini kebanyakan eror terus ktol”</em>
-  - **The rest:** Content (6.67%, up 6.67 pp), TV channels that are missing or don't work; Other (6.67%, down 5.83 pp), no reason given.
+  - **Ads** (30.77%, up 24.10 pp): ads even though they pay for a subscription (15.38%) and too many ads (15.38%).<br/><em>“walaupun udah bayar paket menonton tetap diselipkan iklan”</em>
+  - **Subscription & price** (15.38%, up 15.38 pp): having to pay to watch (7.69%) and free TV channels or shows that now cost money (7.69%).<br/><em>“padahal gratis pas mau layar penuh tiba tiba disuruh bayar aneh padahal gratis”</em>
+  - **Payment & access** (7.69%, down 5.64 pp): refunds and cancelling.<br/><em>“saya membeli langganan tetapi langsung saya batalkan,lalu saya meminta pengembalian dana tetapi di tolak dana say tidak dapat di kembalikan”</em>
+  - **Buffering & playback** (7.69%, down 5.64 pp): a black screen or missing sound.<br/><em>“aduhh layarnya berhenti bergerak tapi suara tetap berjalan ni tolong di perbaiki lagi”</em>
+  - **Crashes & app errors** (7.69%, up 1.03 pp): an app that won't open or install.
+  - **The rest:** Content (7.69%, up 1.03 pp), TV channels that are missing or don't work; Other (7.69%, up 1.03 pp), downloads that fail or are limited.
 
 </details>
 
 <details open>
-<summary><b>Weekly: Week 53, so far</b> (28 Dec – 30 Dec 2026), compared with the same days of week 52 (21 Dec – 23 Dec 2026)</summary>
+<summary><b>Weekly: Week 53, so far</b> (28 Dec – 31 Dec 2026), compared with the same days of week 52 (21 Dec – 24 Dec 2026)</summary>
 
-- **Is it better or worse?** No clear change: **60.00%** of reviews were negative, down **7.74 pp** from **67.74%** in the same days of week 52. With 55 reviews, that is within the normal ups and downs.
-- **Is it a trend?** No clear trend: **63.98%** of reviews were negative over the last four weeks, and **59.28%** in the four before. That could be chance.
-- **What is behind it?** The biggest complaint was **Payment & access**, in **16.36%** of reviews. No single complaint clearly grew or shrank.
+- **Is it better or worse?** No clear change: **64.71%** of reviews were negative, up **2.98 pp** from **61.73%** in the same days of week 52. With 68 reviews, that is within the normal ups and downs.
+- **Is it a trend?** No clear trend. **64.67%** of reviews were negative over the last four weeks, and **59.28%** in the four before. That could be chance.
+- **What is behind it?** The biggest complaint was **Ads**, in **17.65%** of reviews. No single complaint clearly grew or shrank.
 - **What are people saying?** Biggest complaint first, as a share of all reviews:
-  - **Payment & access** (16.36%, up 0.23 pp): most often paid but can't watch, or the package isn't active (7.27%); also money taken without their consent, or automatic renewal (3.64%) and payments or vouchers that don't go through (3.64%).<br/><em>“saya sudah berlangganan lewat aplikasi myXL dan sudah aktif, pas dicek didalam apk video ternyata belum berlangganan :(”</em>
-  - **Ads** (14.55%, up 4.87 pp): mostly too many ads (10.91%); also ads even though they pay for a subscription (3.64%).<br/><em>“terlalu banyak iklan menganggu,jujur nggak mau ngasih bintang tapi terpaksa biar banyak yang tau kalo aplikasi ini nggak nyaman buat nonton:)”</em>
-  - **Buffering & playback** (7.27%, down 7.24 pp): buffering, freezing or lag.<br/><em>“jaringan lancar2 aja, cmn di apk ini aja yang lemot”</em>
-  - **Subscription & price** (5.45%, down 2.61 pp): mostly having to pay to watch (3.64%); also free TV channels or shows that now cost money (1.82%).<br/><em>“saya tidak bisa menonton katanya jika mau menonton harus membeli paket platinum”</em>
-  - **Login & OTP** (3.64%, down 1.20 pp): not being able to log in or sign up.<br/><em>“untuk smntra bintang 2 akun saya udah berlangganan tiba" akun yg udah berlangganan ngk bisa masuk, mohon caranya gmn untuk masuk”</em>
-  - **The rest:** Other (9.09%, down 2.20 pp), mostly no reason given (5.45%); Crashes & app errors (1.82%, up 0.21 pp), errors and bugs; Content (1.82%, up 1.82 pp), TV channels that are missing or don't work.
+  - **Ads** (17.65%, up 7.77 pp): mostly too many ads (11.76%); also ads even though they pay for a subscription (5.88%).<br/><em>“saya sarankan jangan kebanyakan iklan yah dalam satu film iklan cukup sekali yah di awal saja jangan ada iklan lagi”</em>
+  - **Payment & access** (14.71%, down 0.11 pp): most often paid but can't watch, or the package isn't active (5.88%); also money taken without their consent, or automatic renewal (2.94%) and payments or vouchers that don't go through (2.94%).<br/><em>“saya sudah berlangganan lewat aplikasi myXL dan sudah aktif, pas dicek didalam apk video ternyata belum berlangganan :(”</em>
+  - **Subscription & price** (7.35%, up 1.18 pp): mostly having to pay to watch (4.41%); also free TV channels or shows that now cost money (2.94%).<br/><em>“saya tidak bisa menonton katanya jika mau menonton harus membeli paket platinum”</em>
+  - **Buffering & playback** (7.35%, down 4.99 pp): mostly buffering, freezing or lag (5.88%); also a black screen or missing sound (1.47%).<br/><em>“jaringan lancar2 aja, cmn di apk ini aja yang lemot”</em>
+  - **The rest:** Other (8.82%, down 1.05 pp), most often no reason given (4.41%); Login & OTP (2.94%, down 3.23 pp), not being able to log in or sign up; Crashes & app errors (2.94%, up 1.71 pp), an app that won't open or install (1.47%); Content (2.94%, up 2.94 pp), TV channels that are missing or don't work.
 
 </details>
 
 <details>
-<summary><b>Monthly: Dec 2026, so far</b> (1 Dec – 30 Dec 2026), compared with Nov 2026 (1 Nov – 30 Nov 2026)</summary>
+<summary><b>Monthly: Dec 2026</b> (1 Dec – 31 Dec 2026), compared with Nov 2026 (1 Nov – 30 Nov 2026)</summary>
 
-- **Is it better or worse?** No clear change: **63.65%** of reviews were negative in December 2026, up **1.95 pp** from **61.71%** in November 2026. With 553 reviews, that is within the normal ups and downs.
-- **Is it a trend?** Negative reviews are steady: **66.26%** over the last four months, and **65.77%** in the four before.
-- **What is behind it?** The biggest complaint was **Payment & access**, in **15.19%** of reviews. No single complaint clearly grew or shrank. 12 December stood out, with 36 negative reviews instead of the usual 8.50.
+- **Is it better or worse?** No clear change: **64.25%** of reviews were negative in December 2026, up **2.54 pp** from **61.71%** in November 2026. With 565 reviews, that is within the normal ups and downs.
+- **Is it a trend?** Negative reviews are steady: **66.39%** over the last four months, and **65.77%** in the four before.
+- **What is behind it?** The biggest complaint was **Payment & access**, in **15.04%** of reviews. No single complaint clearly grew or shrank. 12 Dec stood out, with 36 negative reviews instead of the usual 8.50.
 - **What are people saying?** Biggest complaint first, as a share of all reviews:
   - **Stood out in the week of 7 Dec:** People were unhappy about not being able to watch BYON, and about problems with PPV. Some people were happy about BYON.
   - **Stood out in the week of 21 Dec:** People were unhappy about Vidio's express feature, which allows users to watch content immediately instead of waiting for it to be released. They complained that the feature was not working properly, causing buffering issues, and that they were being charged for it even though they couldn't watch the content. Some users also expressed frustration with the app's overall performance and compared it unfavorably to Netflix.
-  - **Payment & access** (15.19%, up 3.81 pp): mostly paid but can't watch, or the package isn't active (7.96%, up 4.46 pp); also money taken without their consent, or automatic renewal (2.89%) and payments or vouchers that don't go through (1.81%).<br/><em>“padahal suda beli paket langganan dari AXISNET tapi ternyata gabisa di aktivasi di vidio nya. BUANG BUANG DUIT AJA!”</em>
-  - **Buffering & playback** (13.02%, up 1.20 pp): mostly buffering, freezing or lag (9.76%); also videos that won't play (0.90%) and a black screen or missing sound (0.72%).<br/><em>“masa baru mulai pertandingan liverpool udah ngelag aja servernya percuma langganan”</em>
-  - **Ads** (11.03%, down 2.75 pp): mostly too many ads (6.33%); also ads even though they pay for a subscription (2.17%) and ads that are too long or can't be skipped (0.90%).<br/><em>“terlalu banyak iklan menganggu,jujur nggak mau ngasih bintang tapi terpaksa biar banyak yang tau kalo aplikasi ini nggak nyaman buat nonton:)”</em>
-  - **Subscription & price** (6.15%, up 0.24 pp): mostly having to pay to watch (3.44%); also prices that are too high or keep rising (1.27%) and needing another package on top of the one they have (0.90%).<br/><em>“harus bayar untuk nonton tv!”</em>
-  - **Content** (5.06%, up 0.25 pp): most often TV channels that are missing or don't work (1.81%); also films, series or anime that are missing (1.08%) and missing episodes, or only short clips (0.54%).<br/><em>“kecewa berat, beli paket langganan biar bisa liat TV Indonesia,,, eh malah diacak waktu liat Trans 7 arisan,,, hadeh kecewa kecewaaaa”</em>
-  - **The rest:** Other (6.15%, down 0.85 pp), mostly no reason given (3.25%); Login & OTP (4.16%, up 1.31 pp), mostly not being able to log in or sign up (3.07%); Crashes & app errors (2.53%, down 1.63 pp), mostly errors and bugs (1.81%); TV & casting (0.36%, up 0.36 pp), connecting a phone to the TV.
+  - **Payment & access** (15.04%, up 3.67 pp): mostly paid but can't watch, or the package isn't active (7.79%, up 4.29 pp); also money taken without their consent, or automatic renewal (2.83%) and payments or vouchers that don't go through (1.77%).<br/><em>“padahal suda beli paket langganan dari AXISNET tapi ternyata gabisa di aktivasi di vidio nya. BUANG BUANG DUIT AJA!”</em>
+  - **Buffering & playback** (12.92%, up 1.10 pp): mostly buffering, freezing or lag (9.56%); also a black screen or missing sound (0.88%) and videos that won't play (0.88%).<br/><em>“masa baru mulai pertandingan liverpool udah ngelag aja servernya percuma langganan”</em>
+  - **Ads** (11.50%, down 2.28 pp): mostly too many ads (6.55%); also ads even though they pay for a subscription (2.48%) and ads that are too long or can't be skipped (0.88%).<br/><em>“saya sarankan jangan kebanyakan iklan yah dalam satu film iklan cukup sekali yah di awal saja jangan ada iklan lagi”</em>
+  - **Subscription & price** (6.37%, up 0.46 pp): mostly having to pay to watch (3.54%); also prices that are too high or keep rising (1.24%) and needing another package on top of the one they have (0.88%).<br/><em>“harus bayar untuk nonton tv!”</em>
+  - **Content** (5.13%, up 0.32 pp): most often TV channels that are missing or don't work (1.95%); also films, series or anime that are missing (1.06%) and missing episodes, or only short clips (0.53%).<br/><em>“kecewa berat, beli paket langganan biar bisa liat TV Indonesia,,, eh malah diacak waktu liat Trans 7 arisan,,, hadeh kecewa kecewaaaa”</em>
+  - **The rest:** Other (6.19%, down 0.81 pp), mostly no reason given (3.19%); Login & OTP (4.07%, up 1.23 pp), mostly not being able to log in or sign up (3.01%); Crashes & app errors (2.65%, down 1.50 pp), mostly errors and bugs (1.77%); TV & casting (0.35%, up 0.35 pp), connecting a phone to the TV.
 
 </details>
 
 <details>
-<summary><b>Quarterly: Q4 2026, so far</b> (1 Oct – 30 Dec 2026), compared with the same days of Q3 2026 (1 Jul – 29 Sep 2026)</summary>
+<summary><b>Quarterly: Q4 2026</b> (1 Oct – 31 Dec 2026), compared with Q3 2026 (1 Jul – 30 Sep 2026)</summary>
 
-- **Is it better or worse?** No clear change: **65.87%** of reviews were negative, down **0.53 pp** from **66.39%** in the same days of Q3 2026. With 1,705 reviews, that is within the normal ups and downs.
-- **Is it a trend?** Yes, negative reviews are rising: **64.88%** over the last four quarters, up **9.91 pp** from **54.96%** in the four before.
-- **What is behind it?** Clearly fewer people complained about **Ads** (**11.91%** of reviews, down **4.43 pp**). The biggest complaint was **Payment & access**, in **14.49%** of reviews. 2 days stood out. The worst was 21 Oct, with 89 negative reviews instead of the usual 11.00.
+- **Is it better or worse?** No clear change: **66.05%** of reviews were negative in Q4 2026, down **0.37 pp** from **66.41%** in Q3 2026. With 1,717 reviews, that is within the normal ups and downs.
+- **Is it a trend?** Yes, negative reviews are rising: **64.92%** over the last four quarters, up **9.96 pp** from **54.96%** in the four before.
+- **What is behind it?** Clearly fewer people complained about **Ads**. **12.06%** of reviews mentioned Ads, down **4.19 pp**. The biggest complaint was **Payment & access**, in **14.44%** of reviews. 21 Oct stood out, with 89 negative reviews instead of the usual 11.00.
 - **What are people saying?** Biggest complaint first, as a share of all reviews:
   - **Stood out in the week of 19 Oct:** People were talking about the Persija vs Arema match. They were unhappy about the app crashing, lagging, and not being able to watch the match.
   - **Stood out in the week of 7 Dec:** People were unhappy about not being able to watch BYON, and about problems with PPV. Some people were happy about BYON.
   - **Stood out in the week of 21 Dec:** People were unhappy about Vidio's express feature, which allows users to watch content immediately instead of waiting for it to be released. They complained that the feature was not working properly, causing buffering issues, and that they were being charged for it even though they couldn't watch the content. Some users also expressed frustration with the app's overall performance and compared it unfavorably to Netflix.
-  - **Payment & access** (14.49%, up 0.51 pp): most often paid but can't watch, or the package isn't active (6.57%); also money taken without their consent, or automatic renewal (2.99%) and payments or vouchers that don't go through (1.70%).<br/><em>“aktifasi paket bonus paket vidio yang saya masukan selalu gagal. katanya kamu sudang klaim paket ini. tapi mau nonton kok masih saja belum terdaftar. huuu”</em>
-  - **Buffering & playback** (14.08%, up 1.69 pp): mostly buffering, freezing or lag (11.03%); also videos that won't play (0.82%) and a black screen or missing sound (0.70%).<br/><em>“layanan langganan tapi siaran tv rcti putus putus”</em>
-  - **Ads** (11.91%, down 4.43 pp): mostly too many ads (6.39%, down 3.20 pp); also ads even though they pay for a subscription (3.11%, down 1.28 pp) and ads that are too long or can't be skipped (0.76%).<br/><em>“terlalu banyak iklan menganggu,jujur nggak mau ngasih bintang tapi terpaksa biar banyak yang tau kalo aplikasi ini nggak nyaman buat nonton:)”</em>
-  - **Subscription & price** (5.69%, up 0.04 pp): mostly having to pay to watch (3.17%); also prices that are too high or keep rising (1.11%) and needing another package on top of the one they have (0.65%).<br/><em>“kenapa aplikasi ini pake membayar juga ya?? padahal dulu gaa tuhh kesalll bgttt semenjak dibayar pake aplikasi ini saya tidak tertarik lagi”</em>
-  - **Content** (4.34%, down 0.37 pp): most often TV channels that are missing or don't work (1.11%); also films, series or anime that are missing (1.06%) and matches or sports events that aren't shown (0.70%).<br/><em>“kenapa trans tv tidak bisa tayang di vidio. padahal sudah beli paket keluarga 3.bulan”</em>
-  - **The rest:** Other (7.21%, up 1.40 pp), mostly no reason given (4.52%); Login & OTP (4.11%, up 0.32 pp), mostly not being able to log in or sign up (2.58%); Crashes & app errors (3.81%, up 0.74 pp), mostly errors and bugs (2.11%); TV & casting (0.23%, down 0.42 pp), mostly connecting a phone to the TV (0.18%).
+  - **Payment & access** (14.44%, up 0.37 pp): most often paid but can't watch, or the package isn't active (6.52%); also money taken without their consent, or automatic renewal (2.97%) and payments or vouchers that don't go through (1.69%).<br/><em>“aktifasi paket bonus paket vidio yang saya masukan selalu gagal. katanya kamu sudang klaim paket ini. tapi mau nonton kok masih saja belum terdaftar. huuu”</em>
+  - **Buffering & playback** (14.04%, up 1.64 pp): mostly buffering, freezing or lag (10.95%); also videos that won't play (0.82%) and a black screen or missing sound (0.76%).<br/><em>“layanan langganan tapi siaran tv rcti putus putus”</em>
+  - **Ads** (12.06%, down 4.19 pp): mostly too many ads (6.46%, down 3.05 pp); also ads even though they pay for a subscription (3.20%) and ads that are too long or can't be skipped (0.76%).<br/><em>“apa ini teralu banyak iklan saya tidak sempat menoton videonya sampek 60 iklan”</em>
+  - **Subscription & price** (5.77%, up 0.11 pp): mostly having to pay to watch (3.20%); also prices that are too high or keep rising (1.11%) and needing another package on top of the one they have (0.64%).<br/><em>“kenapa aplikasi ini pake membayar juga ya?? padahal dulu gaa tuhh kesalll bgttt semenjak dibayar pake aplikasi ini saya tidak tertarik lagi”</em>
+  - **Content** (4.37%, down 0.36 pp): most often TV channels that are missing or don't work (1.16%); also films, series or anime that are missing (1.05%) and matches or sports events that aren't shown (0.70%).<br/><em>“kenapa trans tv tidak bisa tayang di vidio. padahal sudah beli paket keluarga 3.bulan”</em>
+  - **The rest:** Other (7.22%, up 1.35 pp), mostly no reason given (4.48%); Login & OTP (4.08%, up 0.33 pp), mostly not being able to log in or sign up (2.56%); Crashes & app errors (3.84%, up 0.80 pp), mostly errors and bugs (2.10%); TV & casting (0.23%, down 0.42 pp), mostly connecting a phone to the TV (0.17%).
 
 </details>
 
 <details>
-<summary><b>Yearly: 2026, so far</b> (1 Jan – 30 Dec 2026), compared with the same days of 2025 (1 Jan – 30 Dec 2025)</summary>
+<summary><b>Yearly: 2026</b> (1 Jan – 31 Dec 2026), compared with 2025 (1 Jan – 31 Dec 2025)</summary>
 
-- **Is it better or worse?** Worse: **64.88%** of reviews were negative, up **9.89 pp** from **54.98%** in the same days of 2025.
-- **Is it a trend?** Yes, negative reviews are rising: **58.89%** over the last two years, up **3.32 pp** from **55.58%** in the two before.
-- **What is behind it?** Clearly more people complained about **Ads** (**12.90%** of reviews, up **5.01 pp**), **Payment & access** (**15.73%** of reviews, up **1.29 pp**) and **Buffering & playback** (**11.46%** of reviews, up **1.02 pp**). 10 days stood out. The worst was 31 Jan, with 128 negative reviews instead of the usual 14.00.
+- **Is it better or worse?** Worse: **64.92%** of reviews were negative in 2026, up **9.96 pp** from **54.96%** in 2025.
+- **Is it a trend?** Yes, negative reviews are rising: **58.92%** over the last two years, up **3.34 pp** from **55.57%** in the two before.
+- **What is behind it?** Clearly more people complained about **Ads** (**12.93%** of reviews, up **5.02 pp**), **Payment & access** (**15.72%** of reviews, up **1.26 pp**) and **Buffering & playback** (**11.46%** of reviews, up **1.03 pp**). 10 days stood out. The worst was 31 Jan, with 128 negative reviews instead of the usual 14.00.
 - **What are people saying?** Biggest complaint first, as a share of all reviews:
   - **Stood out in the week of 26 Jan:** People were unhappy that Persib vs Persis Solo was not shown on TV and was only available on Vidio. They were also unhappy that Vidio was expensive.
   - **Stood out in the week of 8 Jun:** People were unhappy that they couldn't watch Piala Dunia 2026 on TVRI through Vidio, even though they had paid for a subscription.
   - **Stood out in the week of 15 Jun:** People were unhappy about not being able to watch Allobank Festival 2026, Cortis, and Pildun on Vidio. They also complained about the app crashing, not being able to watch Trans7 and Trans TV, and being charged for a service they couldn't use. Some people were happy about being able to watch Cortis on Vidio.
-  - **Payment & access** (15.73%, up 1.29 pp): most often paid but can't watch, or the package isn't active (6.94%, up 2.01 pp); also money taken without their consent, or automatic renewal (3.18%) and payments or vouchers that don't go through (2.04%).<br/><em>“GX jelas udh byr buat nonton salah satu episode film eh ttp GX ke buka padahal saldo udah masuk 😡”</em>
-  - **Ads** (12.90%, up 5.01 pp): mostly too many ads (7.16%, up 2.12 pp); also ads even though they pay for a subscription (3.71%, up 1.94 pp) and ads in the middle of live matches or key moments (0.74%).<br/><em>“tolong donk perbaiki apk nya jangan sering muncul iklannya pada lagi asik nonton eh muncul lagi iklannya hingga akhirnya kita ketinggalan ceritanya apa yang kita nonton”</em>
-  - **Buffering & playback** (11.46%, up 1.02 pp): mostly buffering, freezing or lag (8.63%, up 1.15 pp); also videos that won't play (0.96%) and a black screen or missing sound (0.71%).<br/><em>“ini knp si apk, muter pake wifi malah patah2 giliran pakai paket data malah lancar, mau nton ucl muternya lama benerrrrrr”</em>
-  - **Content** (5.86%, up 0.35 pp): most often matches or sports events that aren't shown (1.73%); also TV channels that are missing or don't work (1.45%) and films, series or anime that are missing (0.95%).<br/><em>“gua udah berlangganan,. bayar 200rb . ternyata nonton "piala dunia" GA BISA. chanel "TVRI" nya di PUTUS. ga iklas sumpah. ga akan gua berlangganan lagi. NYESELLL”</em>
-  - **Subscription & price** (5.62%, down 0.29 pp): mostly having to pay to watch (2.95%); also prices that are too high or keep rising (1.00%) and free TV channels or shows that now cost money (1.00%).<br/><em>“di suruh login buat nonton, uda login kudu berlangganan(bayar) yauda langsung copot gapake lama wkwk”</em>
-  - **The rest:** Other (6.96%, up 1.62 pp), mostly no reason given (4.58%, up 1.39 pp); Login & OTP (3.09%, up 0.94 pp), mostly not being able to log in or sign up (2.08%); Crashes & app errors (2.80%, down 0.03 pp), mostly errors and bugs (1.49%); TV & casting (0.46%, down 0.02 pp), most often the app not opening or not being available on their TV (0.15%).
+  - **Payment & access** (15.72%, up 1.26 pp): most often paid but can't watch, or the package isn't active (6.93%, up 2.01 pp); also money taken without their consent, or automatic renewal (3.17%) and payments or vouchers that don't go through (2.04%).<br/><em>“GX jelas udh byr buat nonton salah satu episode film eh ttp GX ke buka padahal saldo udah masuk 😡”</em>
+  - **Ads** (12.93%, up 5.02 pp): mostly too many ads (7.18%, up 2.12 pp); also ads even though they pay for a subscription (3.73%, up 1.95 pp) and ads in the middle of live matches or key moments (0.74%).<br/><em>“tolong donk perbaiki apk nya jangan sering muncul iklannya pada lagi asik nonton eh muncul lagi iklannya hingga akhirnya kita ketinggalan ceritanya apa yang kita nonton”</em>
+  - **Buffering & playback** (11.46%, up 1.03 pp): mostly buffering, freezing or lag (8.61%, up 1.15 pp); also videos that won't play (0.96%) and a black screen or missing sound (0.72%).<br/><em>“ini knp si apk, muter pake wifi malah patah2 giliran pakai paket data malah lancar, mau nton ucl muternya lama benerrrrrr”</em>
+  - **Content** (5.86%, up 0.36 pp): most often matches or sports events that aren't shown (1.73%); also TV channels that are missing or don't work (1.46%) and films, series or anime that are missing (0.95%).<br/><em>“gua udah berlangganan,. bayar 200rb . ternyata nonton "piala dunia" GA BISA. chanel "TVRI" nya di PUTUS. ga iklas sumpah. ga akan gua berlangganan lagi. NYESELLL”</em>
+  - **Subscription & price** (5.64%, down 0.26 pp): mostly having to pay to watch (2.96%); also free TV channels or shows that now cost money (1.01%) and prices that are too high or keep rising (1.00%).<br/><em>“di suruh login buat nonton, uda login kudu berlangganan(bayar) yauda langsung copot gapake lama wkwk”</em>
+  - **The rest:** Other (6.97%, up 1.63 pp), mostly no reason given (4.57%, up 1.39 pp); Login & OTP (3.08%, up 0.94 pp), mostly not being able to log in or sign up (2.08%); Crashes & app errors (2.80%, down 0.01 pp), mostly errors and bugs (1.49%); TV & casting (0.46%, down 0.02 pp), most often the app not opening or not being available on their TV (0.14%).
 
 </details>
 
